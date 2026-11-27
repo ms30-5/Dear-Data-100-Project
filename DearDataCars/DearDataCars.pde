@@ -3,7 +3,7 @@ Table cars;
 void setup() {
   size(600, 400);
 
-  cars = loadTable("Dear Data 100 Project(Sheet1).csv", "header");
+  cars = loadTable("Dear Data 100 Project.csv", "header");
 
   background(255);
   fill(0);
